@@ -1,0 +1,74 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #1a1c1f;
+}
+
+#game-container {
+  width: 100vw;
+  height: 100vh;
+}
+
+canvas {
+  display: block;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 0.75rem;
+  text-align: center;
+  padding: 1.5rem;
+  background: linear-gradient(rgba(6, 10, 18, 0.85), rgba(6, 10, 18, 0.85));
+  backdrop-filter: blur(2px);
+  color: #f4f8ff;
+  z-index: 10;
+}
+
+.overlay h1,
+.overlay h2 {
+  margin: 0;
+}
+
+.hud {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 5;
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background: rgba(14, 15, 17, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #d8e7ff;
+  min-width: 170px;
+  font-weight: 600;
+}
+
+button {
+  justify-self: center;
+  border: none;
+  padding: 0.65rem 1.2rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffd166, #fca311);
+  color: #2b1604;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.visible {
+  display: grid !important;
+}
