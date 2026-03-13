@@ -144,6 +144,7 @@ class TempleRunnerGame {
     this.player.isGrounded = true;
     this.player.isSliding = false;
 
+    this.track.reset(this.player.group.position.z);
     this.obstacles.reset();
     this.coinManager.reset();
 

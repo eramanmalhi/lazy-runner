@@ -102,4 +102,17 @@ export class TrackManager {
       this.scene.remove(removed);
     }
   }
+
+  reset(playerZ = 4) {
+    for (const segment of this.segments) {
+      this.scene.remove(segment);
+    }
+
+    this.segments = [];
+    this.nextSegmentZ = playerZ + this.segmentLength / 2;
+
+    for (let i = 0; i < this.segmentCount; i += 1) {
+      this._spawnSegment();
+    }
+  }
 }
