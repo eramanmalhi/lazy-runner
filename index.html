@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temple Dash Runner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="game-container"></div>
+
+    <div id="start-screen" class="overlay visible">
+      <h1>Temple Run: Realistic Mode</h1>
+      <p>Use <strong>← / →</strong> to switch lanes, <strong>↑</strong> to jump, <strong>↓</strong> to slide.</p>
+      <p>On mobile: swipe left/right/up/down.</p>
+      <button id="start-button">Start Run</button>
+    </div>
+
+    <div id="hud" class="hud hidden">
+      <div>Distance: <span id="distance-score">0</span></div>
+      <div>Coins: <span id="coin-score">0</span></div>
+      <div>Total: <span id="total-score">0</span></div>
+      <div>Speed: <span id="speed-value">0</span></div>
+    </div>
+
+    <div id="game-over-screen" class="overlay hidden">
+      <h2>Game Over</h2>
+      <p>Distance: <span id="final-distance">0</span></p>
+      <p>Coins: <span id="final-coins">0</span></p>
+      <p>Total Score: <span id="final-score">0</span></p>
+      <button id="restart-button">Restart</button>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
